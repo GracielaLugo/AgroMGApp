@@ -1,0 +1,16 @@
+.git/
+.vs/
+**/bin/
+**/obj/
+**/*.user
+**/*.suo
+**/.env
+**/.env.*
+!**/.env.example
+**/secrets*.json
+**/appsettings.*.local.json
+**/appsettings.Production.json
+**/appsettings.*.Production.json
+AgroMG.Api/appsettings.Development.json
+AgroMG.Mobile/
+AgroMG.Tests/

@@ -1,0 +1,9 @@
+<Shell
+    x:Class="AgroMG.Mobile.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="AgroMG Control"
+    Shell.BackgroundColor="{AppThemeBinding Light={StaticResource White}, Dark={StaticResource OffBlack}}"
+    Shell.ForegroundColor="{AppThemeBinding Light={StaticResource OliveDark}, Dark={StaticResource WarmWhite}}"
+    Shell.TitleColor="{AppThemeBinding Light={StaticResource OliveDark}, Dark={StaticResource WarmWhite}}"
+    Shell.UnselectedColor="{AppThemeBinding Light={StaticResource TextSecondary}, Dark={StaticResource TextSecondaryDark}}" />

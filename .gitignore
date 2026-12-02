@@ -1,0 +1,27 @@
+# Build outputs
+**/bin/
+**/obj/
+
+# IDE and user-specific files
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+**/secrets*.json
+**/appsettings.*.local.json
+**/appsettings.Production.json
+**/appsettings.*.Production.json
+
+# Certificates and private keys
+*.pfx
+*.p12
+*.key
+
+# OS-generated files
+.DS_Store
+Thumbs.db

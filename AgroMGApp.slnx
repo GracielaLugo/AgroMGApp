@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="AgroMG.Api/AgroMG.Api.csproj" />
+  <Project Path="AgroMG.Domain/AgroMG.Domain.csproj" />
+  <Project Path="AgroMG.Infrastructure/AgroMG.Infrastructure.csproj" />
+  <Project Path="AgroMG.Mobile/AgroMG.Mobile.csproj" />
+  <Project Path="AgroMG.Tests/AgroMG.Tests.csproj" />
+</Solution>
